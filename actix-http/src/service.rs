@@ -415,7 +415,7 @@ mod rustls_0_20 {
             Error = TlsError<io::Error, DispatchError>,
             InitError = (),
         > {
-            let mut protos = vec![b"h2".to_vec(), b"http/1.1".to_vec()];
+            let mut protos = vec![b"http/1.1".to_vec()];
             protos.extend_from_slice(&config.alpn_protocols);
             config.alpn_protocols = protos;
 
@@ -511,7 +511,7 @@ mod rustls_0_21 {
             Error = TlsError<io::Error, DispatchError>,
             InitError = (),
         > {
-            let mut protos = vec![b"h2".to_vec(), b"http/1.1".to_vec()];
+            let mut protos = vec![b"http/1.1".to_vec()];
             protos.extend_from_slice(&config.alpn_protocols);
             config.alpn_protocols = protos;
 
@@ -607,7 +607,7 @@ mod rustls_0_22 {
             Error = TlsError<io::Error, DispatchError>,
             InitError = (),
         > {
-            let mut protos = vec![b"h2".to_vec(), b"http/1.1".to_vec()];
+            let mut protos = vec![b"http/1.1".to_vec()];
             protos.extend_from_slice(&config.alpn_protocols);
             config.alpn_protocols = protos;
 
@@ -703,7 +703,7 @@ mod rustls_0_23 {
             Error = TlsError<io::Error, DispatchError>,
             InitError = (),
         > {
-            let mut protos = vec![b"h2".to_vec(), b"http/1.1".to_vec()];
+            let mut protos = vec![b"http/1.1".to_vec()];
             protos.extend_from_slice(&config.alpn_protocols);
             config.alpn_protocols = protos;
 
